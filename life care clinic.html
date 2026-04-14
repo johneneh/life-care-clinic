@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>life care clinic</title>
+</head>
+
+<body>
+       
+    <!-- Header and Navigation-->
+
+    <header>
+
+        <h1>life Care Health Center</h1>
+        <p> Your solution to wellnes and healthy Life</p>
+        <nav>
+            <ul>
+                <li><a href="#home">homepage section</a></li>
+                <li><a href="#services">service section</a></li>
+                <li><a href="#doctors">resident doctors</a></li>
+                <li><a href="#appointment">book appointment</a></li>
+                <li><a href="#health"> health tips</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Homepage Section-->
+
+    <section id="home">
+        <h2> Welcome to our page </h2>
+        <p>At life care we are dedicated to empowering you with reliable health information and connecting you with the care you need</p>
+        <p>your wellbeing is our top priority ,offering clear,accessible and up-to-date health information</p>
+
+        <img src="/clinic.img/life care clinic image.jpg" alt="life care clinic image">
+
+        <div>
+            <h3>Why choose us</h3>
+            <ul>
+                <li> we are dedicated to your wellbeing</li>
+                <li> we provide <strong> Accessible Health </strong> care for our patients</li>
+                <li>We have <strong>experienced</strong> and caring professionals</li>
+                <li> modern health solutions</li>
+                <li>We offer inurance coverage support</li>
+            </ul>
+        </div>
+
+    </section>
+    
+    <!--services section-->
+
+    <section id="services">
+        <h2> services we offer </h2>
+
+        <h3>primary care services </h3>
+        <dl>
+            <dt>Routine health service</dt>
+            <dd>check-ups,caccinations an immunization,health screening,general medical examinations</dd>
+
+            <dt> managementof common illnesses and chronic conditions</dt>
+            <dd>management of chronic diseases like diabetes hypertension,treatment of everyday issues like flu</dd>
+
+            <dt>Health promotion and counselling</dt>
+            <dd> wellness counselling, Health education</dd>
+        </dl>
+
+        <h3>secondary care Services</h3>
+        <dl>
+            <dt> Specialist consultation</dt>
+            <dd> cardiological,dematological, neurological Consultations</dd>
+
+            <dt> care for broken bones</dt>
+            <dd> treatment and care for fractures and other bone injuries</dd>
+
+            <dt> Emergency care</dt>
+            <dd> we have regional hospitrals that address urgent medical situations</dd>
+            
+        </dl>
+
+    </section>
+
+    <!--- doctors table-->
+
+    <section id="doctors">
+        <h2>Meet Our Doctors</h2>
+
+        <table border="1">
+            <caption> Here is an overview of our doctors and their periods</caption>
+
+            <thead>
+                <tr>
+                    <td> Name</td>
+                    <td> Specification</td>
+                    <td> Qualification</td>
+                    <td> Available days</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Dr moon</td>
+                    <td>pediatrician</td>
+                    <td>Md,Mbbs</td>
+                    <td>Mon</td>
+                </tr>
+                <tr>
+                    <td rowspan="2">Dr james</td>
+                    <td rowspan="2">general physician</td>
+                    <td rowspan="2">Md,Mbbs,ABMS</td>
+                    <td>tue</td>
+                </tr>
+                <tr>
+                    <td>sat</td>
+                </tr>
+                <tr>
+                    <td>Dr peter</td>
+                    <td>cardiologist</td>
+                    <td>Md,Fcc</td>
+                    <td>thur</td>
+                </tr>
+                <tr>
+                    <td>Dr hage</td>
+                    <td>Orthopedic</td>
+                    <td>Ms,Ortho</td>
+                    <td>fri</td>
+                </tr>
+                <tr>
+                    <td>Dr sarah</td>
+                    <td>Dermatologist</td>
+                    <td>Md,FAAD,</td>
+                    <td>sunday</td>
+                </tr>
+                <tr>
+                    <td> Dr john eneh</td>
+                    <td> neurologist</td>
+                    <td> Md,ABPN,</td>
+                    <td> Wed</td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </section>
+    <br>
+
+    <!--Appointment booking form-->
+
+    <section id="appointment">
+        <form action="#">
+            <fieldset>
+                <legend>Personal information</legend>
+                <label for="fullname">patient fullname</label>
+                <input 
+                type="text"
+                placeholder="First last"
+                id="fullname"
+                required
+                >
+
+                <label for="date-of-birth">date of birth</label>
+                <input 
+                type="date"
+                id="date-of-birth"
+                required
+                >
+
+                <label for="email">Email</label>
+                <input type="email"
+                placeholder="example@mail.com"
+                id="email"
+                >
+
+                <label for="Phone">phone Number</label>
+                <input 
+                type="tel"
+                id="phone"
+                placeholder="+2341236890"
+                required
+                >
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Appointment information</legend>
+                <label for="doctor"> preffered doctor</label>
+                <select id="doctor">
+                    <option value="">select doctor</option>
+                    <option value="dr moon"> Dr moon</option>
+                    <option value=" dr peter"> Dr peter</option>
+                    <option value=" dr james"> Dr james</option>
+                    <option value=" dr hage">Dr hage</option>
+                    <option value=" dr sarah">Dr sarah</option>
+                    <option value=" dr john"> Dr john eneh</option>
+                </select>
+
+                <label for="appoint-date">Appointment date</label>
+                <input 
+                type="date"
+                id="appoint-date"
+                name="appoint-date"
+                required>
+
+                <label for="appoint-time">appointment time</label>
+                <input type="time"
+                id="appoint-time"
+                name="appoint-date"
+                required>
+
+                <label for="reason"> reason for Visit</label>
+                <textarea name="reason" id="reason" rows="4" cols="50"></textarea>
+
+                <label> patient type</label>
+                <input 
+                type="radio"
+                name="patient-type"
+                id="new-patient"
+                >
+                <label for="new-patient">new patient</label>
+                <input type="radio"
+                name="patient-type"
+                id="returning-patient"
+                >
+                <label for="returning-patient"> returning-patient</label>
+
+                <input 
+                type="checkbox"
+                name="insurance"
+                id="insurance"
+                >
+                <label for="insurance"> Insurance Available</label>
+
+
+            </fieldset>
+
+            <button type="submit">submit here</button>
+
+        </form>
+    </section>
+
+    <!-- health tips section-->
+
+    <section id="health">
+
+        <h2>  health tips for healthy living</h2>
+
+        <article>
+            <h3> Sress management and mental well being</h3>
+            <p></p>
+            <ol>
+                <li></li>
+                <li></li>
+                <li></li>
+            </ol>
+        </article>
+
+
+        <article>
+            <h3>physical vitality</h3>
+            <p>fast ways to improve your physique and keep your body in a good shape</p>
+            <ol>
+                <li>drink about 500ml of water immediately upon waking to boost metabolism</li>
+                <li>A 10-minute walk after dinner can significantly lower blood sugar</li>
+                <li> for every 30 minutes of sitting stand and stretch for 5 minutes to boost</li>
+            </ol>
+        </article>
+
+
+        <article>
+            <h3> optimiezd sleep hygiene</h3>
+            <p>quick tips for achieving an optimum rest</p>
+            <ol>
+                <li>use white noise apps to muffle disruptions and maintain abedroom temperature  that works for you</li>
+                <li>avoid blue light from phone at least one hour before sleep</li>
+                <li>Wake up and go to bed the same time everyday to regulate your bodies internal clock</li>
+            </ol>
+        </article>
+    </section>
+
+    <!--footer-->
+    <footer>
+
+        <p> &copy;2026 Life Care Clinic All Rights Reserved</p>
+
+        <address>
+            123 east valley,hiltop corner,enuhill city <br>
+            phone: (+234 419 5678) Email: contact@lifecare.
+            com
+        </address>
+
+        <p><strong>EMERGENCY :</strong> for emergency cases please contact immediately</p>
+
+        <div>
+            <h2> Quick links</h2>
+            <ul>
+                <li><a href="#home"> Home</a></li>
+                <li><a href="#services"> Services</a></li>
+                <li><a href="#appointment"> Book Appointment</a></li>
+            </ul>
+        </div>
+    </footer>
+    
+</body>
+</html>
